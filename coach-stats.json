@@ -59,17 +59,17 @@
     "name": "The Cookout 2026",
     "players": 238
    },
-   "conversion": 0.3775,
+   "conversion": 0.3791,
    "eventWins": 15,
-   "events": 160,
-   "gameWinRate": 0.3118,
+   "events": 162,
+   "gameWinRate": 0.3126,
    "games": {
-    "draws": 111,
-    "losses": 293,
-    "wins": 183
+    "draws": 113,
+    "losses": 296,
+    "wins": 186
    },
    "profile": "https://topdeck.gg/profile/@spuki",
-   "topCuts": 57,
+   "topCuts": 58,
    "topdeckId": "yDmurQQALDMAZ5XelLf8KibSaaB3"
   },
   "Jason Doan": {
@@ -77,17 +77,17 @@
     "name": "SIEGE cEDH 10K",
     "players": 308
    },
-   "conversion": 0.7476,
-   "eventWins": 63,
-   "events": 209,
-   "gameWinRate": 0.4741,
+   "conversion": 0.7488,
+   "eventWins": 64,
+   "events": 210,
+   "gameWinRate": 0.4748,
    "games": {
     "draws": 247,
-    "losses": 251,
-    "wins": 449
+    "losses": 253,
+    "wins": 452
    },
    "profile": "https://topdeck.gg/profile/@fenodreams",
-   "topCuts": 154,
+   "topCuts": 155,
    "topdeckId": "10XZGpOw5vVlD7VeYRO1XvBv3Ft2"
   },
   "Joseph Fago": {
@@ -113,17 +113,17 @@
     "name": "Ohio cEDH: Highlander 3",
     "players": 123
    },
-   "conversion": 0.5738,
+   "conversion": 0.5806,
    "eventWins": 6,
-   "events": 62,
-   "gameWinRate": 0.4107,
+   "events": 63,
+   "gameWinRate": 0.4111,
    "games": {
-    "draws": 74,
-    "losses": 124,
-    "wins": 138
+    "draws": 76,
+    "losses": 126,
+    "wins": 141
    },
    "profile": "https://topdeck.gg/profile/@varraks",
-   "topCuts": 35,
+   "topCuts": 36,
    "topdeckId": "tiM4KFkVXnMW4L1Sh7JSbuGEDf82"
   },
   "Zach Adler": {
@@ -146,5 +146,5 @@
   }
  },
  "source": "https://topdeck.gg",
- "updated": "2026-11-28T14:46:58Z"
+ "updated": "2026-11-29T14:47:16Z"
 }
