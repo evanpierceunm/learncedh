@@ -476,6 +476,17 @@
     "topCut": 4,
     "wins": 2
    },
+   "cedh-454": {
+    "date": 1796518800,
+    "draws": 2,
+    "losses": 1,
+    "madeTopCut": true,
+    "name": "CEDH",
+    "place": 3,
+    "players": 19,
+    "topCut": 4,
+    "wins": 2
+   },
    "cedh-456": {
     "date": 1789256700,
     "draws": 1,
@@ -1014,6 +1025,17 @@
     "players": 40,
     "topCut": 4,
     "wins": 1
+   },
+   "level-7-englewood-weekly-cedh-tournament-where-the-grass-is": {
+    "date": 1796434200,
+    "draws": 1,
+    "losses": 1,
+    "madeTopCut": true,
+    "name": "Level 7 Englewood Weekly CEDH tournament where the grass is green and the commanders are pretty. Oh. Take. Me. Home.",
+    "place": 2,
+    "players": 31,
+    "topCut": 4,
+    "wins": 2
    },
    "level-7-englewoods-weekly-cedh-fungasm-brought-to-you-by": {
     "date": 1787963400,
@@ -5369,6 +5391,17 @@
     "topCut": 4,
     "wins": 0
    },
+   "cedh-454": {
+    "date": 1796518800,
+    "draws": 1,
+    "losses": 1,
+    "madeTopCut": true,
+    "name": "CEDH",
+    "place": 2,
+    "players": 19,
+    "topCut": 4,
+    "wins": 3
+   },
    "cedh-456": {
     "date": 1789256700,
     "draws": 2,
@@ -5753,6 +5786,17 @@
     "players": 40,
     "topCut": 4,
     "wins": 2
+   },
+   "level-7-englewood-weekly-cedh-tournament-where-the-grass-is": {
+    "date": 1796434200,
+    "draws": 2,
+    "losses": 0,
+    "madeTopCut": false,
+    "name": "Level 7 Englewood Weekly CEDH tournament where the grass is green and the commanders are pretty. Oh. Take. Me. Home.",
+    "place": 6,
+    "players": 31,
+    "topCut": 4,
+    "wins": 1
    },
    "level-7-games-cedh-engelwood-13026": {
     "date": 1769823000,
@@ -6866,6 +6910,17 @@
     "players": 50,
     "topCut": 10,
     "wins": 3
+   },
+   "legionmania-3": {
+    "date": 1796497200,
+    "draws": 0,
+    "losses": 0,
+    "madeTopCut": false,
+    "name": "Legionmania: Gold \ud83d\ude0e",
+    "place": 83,
+    "players": 89,
+    "topCut": 16,
+    "wins": 0
    },
    "level-02-hexdrinker-lost-levels-bff": {
     "date": 1788022800,
@@ -8875,6 +8930,17 @@
     "topCut": 16,
     "wins": 4
    },
+   "commander-invitational-qualifier-current-nerd-cafe-6": {
+    "date": 1796493600,
+    "draws": 3,
+    "losses": 2,
+    "madeTopCut": true,
+    "name": "cEDH 3K Tournament! Celebrating 5 YEARS of Current! w/ Land, Go Events!",
+    "place": 9,
+    "players": 48,
+    "topCut": 10,
+    "wins": 1
+   },
    "commander-invitational-qualifier-gamer-geeks": {
     "date": 1765042200,
     "draws": 0,
@@ -10010,7 +10076,7 @@
    }
   }
  },
- "fetchedThrough": 1796482543,
+ "fetchedThrough": 1796568851,
  "ids": [
   "10XZGpOw5vVlD7VeYRO1XvBv3Ft2",
   "GHPNb0E7DnWMVIsJIhYSXre58rB3",
