@@ -3280,6 +3280,17 @@
     "topCut": 16,
     "wins": 3
    },
+   "mulligan-championship-series-monthly-december": {
+    "date": 1796569200,
+    "draws": 0,
+    "losses": 4,
+    "madeTopCut": true,
+    "name": "Mulligan Championship Series - Monthly December With a Guaranteed Dual Land",
+    "place": 3,
+    "players": 36,
+    "topCut": 10,
+    "wins": 3
+   },
    "mulligan-championship-series-november-w-guaranteed": {
     "date": 1793546100,
     "draws": 1,
@@ -10076,7 +10087,7 @@
    }
   }
  },
- "fetchedThrough": 1796568851,
+ "fetchedThrough": 1796666146,
  "ids": [
   "10XZGpOw5vVlD7VeYRO1XvBv3Ft2",
   "GHPNb0E7DnWMVIsJIhYSXre58rB3",
