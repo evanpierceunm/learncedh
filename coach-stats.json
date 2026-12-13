@@ -23,14 +23,14 @@
     "name": "TM Circuit Act 10: Puppet's Snare",
     "players": 105
    },
-   "conversion": 0.6622,
+   "conversion": 0.6533,
    "eventWins": 14,
-   "events": 76,
-   "gameWinRate": 0.4192,
+   "events": 77,
+   "gameWinRate": 0.4162,
    "games": {
-    "draws": 78,
-    "losses": 134,
-    "wins": 153
+    "draws": 80,
+    "losses": 136,
+    "wins": 154
    },
    "profile": "https://topdeck.gg/profile/@thekiritogod",
    "topCuts": 49,
@@ -59,9 +59,9 @@
     "name": "The Cookout 2026",
     "players": 238
    },
-   "conversion": 0.3831,
+   "conversion": 0.3806,
    "eventWins": 15,
-   "events": 163,
+   "events": 164,
    "gameWinRate": 0.3111,
    "games": {
     "draws": 116,
@@ -77,17 +77,17 @@
     "name": "SIEGE cEDH 10K",
     "players": 308
    },
-   "conversion": 0.7524,
+   "conversion": 0.7536,
    "eventWins": 64,
-   "events": 213,
-   "gameWinRate": 0.4741,
+   "events": 214,
+   "gameWinRate": 0.4742,
    "games": {
-    "draws": 252,
-    "losses": 256,
-    "wins": 458
+    "draws": 253,
+    "losses": 257,
+    "wins": 460
    },
    "profile": "https://topdeck.gg/profile/@fenodreams",
-   "topCuts": 158,
+   "topCuts": 159,
    "topdeckId": "10XZGpOw5vVlD7VeYRO1XvBv3Ft2"
   },
   "Joseph Fago": {
@@ -95,14 +95,14 @@
     "name": "Level 7's  Second of the Season 1k",
     "players": 57
    },
-   "conversion": 0.4262,
+   "conversion": 0.4228,
    "eventWins": 12,
-   "events": 124,
-   "gameWinRate": 0.315,
+   "events": 125,
+   "gameWinRate": 0.3151,
    "games": {
-    "draws": 155,
+    "draws": 157,
     "losses": 232,
-    "wins": 178
+    "wins": 179
    },
    "profile": "https://topdeck.gg/profile/@pigeonize",
    "topCuts": 52,
@@ -146,5 +146,5 @@
   }
  },
  "source": "https://topdeck.gg",
- "updated": "2026-12-12T06:06:07Z"
+ "updated": "2026-12-13T06:06:17Z"
 }
