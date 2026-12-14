@@ -465,6 +465,17 @@
     "topCut": 4,
     "wins": 3
    },
+   "cedh-322": {
+    "date": 1797123600,
+    "draws": 2,
+    "losses": 1,
+    "madeTopCut": true,
+    "name": "CEDH",
+    "place": 2,
+    "players": 28,
+    "topCut": 4,
+    "wins": 2
+   },
    "cedh-419": {
     "date": 1792886400,
     "draws": 3,
@@ -5424,6 +5435,17 @@
     "topCut": 4,
     "wins": 0
    },
+   "cedh-322": {
+    "date": 1797123600,
+    "draws": 2,
+    "losses": 1,
+    "madeTopCut": false,
+    "name": "CEDH",
+    "place": 10,
+    "players": 28,
+    "topCut": 4,
+    "wins": 1
+   },
    "cedh-454": {
     "date": 1796518800,
     "draws": 1,
@@ -6701,6 +6723,17 @@
     "players": 20,
     "topCut": 4,
     "wins": 3
+   },
+   "cedh-malevolent-rumble-2": {
+    "date": 1797102000,
+    "draws": 0,
+    "losses": 0,
+    "madeTopCut": false,
+    "name": "cEDH Malevolent Rumble #2",
+    "place": 34,
+    "players": 39,
+    "topCut": 4,
+    "wins": 0
    },
    "cedh-showdown-2": {
     "date": 1748109600,
@@ -8058,6 +8091,17 @@
     "players": 18,
     "topCut": 4,
     "wins": 0
+   },
+   "jingle-jangle-cedh-tournament": {
+    "date": 1797095700,
+    "draws": 1,
+    "losses": 3,
+    "madeTopCut": true,
+    "name": "Jingle Jangle CEDH Tournament",
+    "place": 11,
+    "players": 75,
+    "topCut": 16,
+    "wins": 2
    },
    "june-3k-cedh-gold-event": {
     "date": 1751126400,
@@ -10131,7 +10175,7 @@
    }
   }
  },
- "fetchedThrough": 1797141962,
+ "fetchedThrough": 1797228529,
  "ids": [
   "10XZGpOw5vVlD7VeYRO1XvBv3Ft2",
   "GHPNb0E7DnWMVIsJIhYSXre58rB3",
