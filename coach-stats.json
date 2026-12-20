@@ -41,17 +41,17 @@
     "name": "The Boil",
     "players": 222
    },
-   "conversion": 0.6341,
-   "eventWins": 18,
-   "events": 125,
-   "gameWinRate": 0.4199,
+   "conversion": 0.6371,
+   "eventWins": 19,
+   "events": 126,
+   "gameWinRate": 0.4214,
    "games": {
-    "draws": 141,
-    "losses": 272,
-    "wins": 299
+    "draws": 143,
+    "losses": 273,
+    "wins": 303
    },
    "profile": "https://topdeck.gg/profile/GHPNb0E7DnWMVIsJIhYSXre58rB3",
-   "topCuts": 78,
+   "topCuts": 79,
    "topdeckId": "GHPNb0E7DnWMVIsJIhYSXre58rB3"
   },
   "Jacob Reed": {
@@ -113,17 +113,17 @@
     "name": "Ohio cEDH: Highlander 3",
     "players": 123
    },
-   "conversion": 0.5873,
+   "conversion": 0.5938,
    "eventWins": 6,
-   "events": 64,
-   "gameWinRate": 0.4097,
+   "events": 65,
+   "gameWinRate": 0.4129,
    "games": {
     "draws": 77,
-    "losses": 129,
-    "wins": 143
+    "losses": 132,
+    "wins": 147
    },
    "profile": "https://topdeck.gg/profile/@varraks",
-   "topCuts": 37,
+   "topCuts": 38,
    "topdeckId": "tiM4KFkVXnMW4L1Sh7JSbuGEDf82"
   },
   "Zach Adler": {
@@ -146,5 +146,5 @@
   }
  },
  "source": "https://topdeck.gg",
- "updated": "2026-12-19T06:04:58Z"
+ "updated": "2026-12-20T06:04:45Z"
 }
