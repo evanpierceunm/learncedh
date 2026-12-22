@@ -10030,6 +10030,28 @@
     "topCut": 16,
     "wins": 1
    },
+   "the-guild-black-lotus-qualifier": {
+    "date": 1797701700,
+    "draws": 0,
+    "losses": 2,
+    "madeTopCut": false,
+    "name": "The Guild Black Lotus Qualifier",
+    "place": 6,
+    "players": 37,
+    "topCut": 4,
+    "wins": 2
+   },
+   "the-guild-redemption-event": {
+    "date": 1797721200,
+    "draws": 0,
+    "losses": 1,
+    "madeTopCut": true,
+    "name": "The Guild Redemption Event",
+    "place": 1,
+    "players": 15,
+    "topCut": 4,
+    "wins": 3
+   },
    "the-guild-summer-cedh-tournament": {
     "date": 1782579600,
     "draws": 0,
@@ -10197,7 +10219,7 @@
    }
   }
  },
- "fetchedThrough": 1797833192,
+ "fetchedThrough": 1797919490,
  "ids": [
   "10XZGpOw5vVlD7VeYRO1XvBv3Ft2",
   "GHPNb0E7DnWMVIsJIhYSXre58rB3",
