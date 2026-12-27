@@ -8809,6 +8809,28 @@
     "topCut": 16,
     "wins": 1
    },
+   "after-xmas-cedh": {
+    "date": 1798308900,
+    "draws": 1,
+    "losses": 2,
+    "madeTopCut": true,
+    "name": "After XMAS cEDH",
+    "place": 1,
+    "players": 25,
+    "topCut": 4,
+    "wins": 2
+   },
+   "after-xmas-cedh-2-after-xmas-er": {
+    "date": 1798327800,
+    "draws": 1,
+    "losses": 1,
+    "madeTopCut": false,
+    "name": "After XMAS cEDH 2: After Xmas-er",
+    "place": 4,
+    "players": 16,
+    "topCut": 0,
+    "wins": 1
+   },
    "aglccs-10000-cedh-main-event-copy": {
     "date": 1753534800,
     "draws": 0,
@@ -10219,7 +10241,7 @@
    }
   }
  },
- "fetchedThrough": 1798265068,
+ "fetchedThrough": 1798351459,
  "ids": [
   "10XZGpOw5vVlD7VeYRO1XvBv3Ft2",
   "GHPNb0E7DnWMVIsJIhYSXre58rB3",
